@@ -1,0 +1,9 @@
+{
+  "appId": "app.lovable.f8a23ba73e9248da9a0c366fa8d841bc",
+  "appName": "A Lovable project",
+  "webDir": "dist",
+  "server": {
+    "url": "https://f8a23ba7-3e92-48da-9a0c-366fa8d841bc.lovableproject.com?forceHideBadge=true",
+    "cleartext": true
+  }
+}
